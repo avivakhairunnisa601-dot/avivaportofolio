@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zora Fashion - Koleksi Pakaian Modern</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .orange-gradient {
+            background: linear-gradient(135deg, #ff8c00 0%, #ff4500 100%);
+        }
+        .text-orange-primary {
+            color: #ff4500;
+        }
+        .bg-orange-primary {
+            background-color: #ff4500;
+        }
+        #backToTop {
+            display: none;
+            transition: opacity 0.3s;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <!-- Header / Navbar -->
+    <header class="fixed w-full z-50 bg-white shadow-md">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-orange-primary">ZORA<span class="text-gray-800">FASHION</span></div>
+            <div class="hidden md:flex space-x-6 items-center">
+                <a href="#home" class="hover:text-orange-primary transition">Home</a>
+                <a href="#about" class="hover:text-orange-primary transition">About</a>
+                <a href="#services" class="hover:text-orange-primary transition">Services</a>
+                <a href="#features" class="hover:text-orange-primary transition">Features</a>
+                <a href="#pricing" class="hover:text-orange-primary transition">Pricing</a>
+                <a href="#blog" class="hover:text-orange-primary transition">Blog</a>
+                <a href="#contact" class="bg-orange-primary text-white px-5 py-2 rounded-full hover:bg-orange-600 transition">Hubungi Kami</a>
+            </div>
+            <button class="md:hidden text-2xl" id="menuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="relative h-screen flex items-center bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&q=80&w=2070');">
+        <div class="absolute inset-0 bg-black opacity-50"></div>
+        <div class="container mx-auto px-6 relative z-10 text-white text-center md:text-left">
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-4 uppercase leading-tight">Gaya Anda, <br><span class="text-orange-400">Identitas Anda.</span></h1>
+            <p class="text-xl mb-8 max-w-lg">Temukan koleksi pakaian eksklusif dengan kualitas premium dan desain yang mengikuti tren masa kini.</p>
+            <div class="flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-4">
+                <a href="#project" class="bg-orange-primary text-white px-8 py-3 rounded-md font-bold hover:bg-orange-600 transition text-center">Belanja Sekarang</a>
+                <a href="#about" class="border-2 border-white text-white px-8 py-3 rounded-md font-bold hover:bg-white hover:text-black transition text-center">Pelajari Lebih Lanjut</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&q=80&w=1000" alt="Tentang Kami" class="rounded-lg shadow-2xl">
+            </div>
+            <div class="md:w-1/2 md:pl-12">
+                <h2 class="text-orange-primary font-bold uppercase tracking-wider mb-2">Tentang Kami</h2>
+                <h3 class="text-4xl font-bold mb-6 text-gray-900">Membangun Kepercayaan Sejak 2010</h3>
+                <p class="text-gray-600 mb-6 leading-relaxed">Zora Fashion bukan sekadar toko baju biasa. Kami adalah komunitas bagi mereka yang mencintai estetika dan kualitas. Setiap helai kain yang kami pilih melewati proses kurasi yang ketat untuk memastikan kenyamanan Anda.</p>
+                <ul class="space-y-3 mb-8">
+                    <li class="flex items-center"><i class="fas fa-check-circle text-orange-primary mr-2"></i> Bahan Organik Ramah Lingkungan</li>
+                    <li class="flex items-center"><i class="fas fa-check-circle text-orange-primary mr-2"></i> Desain Eksklusif Terbatas</li>
+                    <li class="flex items-center"><i class="fas fa-check-circle text-orange-primary mr-2"></i> Pengiriman Ke Seluruh Dunia</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-100 text-center">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-12">Layanan Unggulan</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-xl transition group">
+                    <div class="w-16 h-16 bg-orange-100 text-orange-primary rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-orange-primary group-hover:text-white transition">
+                        <i class="fas fa-scissors text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Custom Tailoring</h4>
+                    <p class="text-gray-600">Sesuaikan ukuran pakaian sesuai dengan bentuk tubuh Anda secara presisi.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-xl transition group">
+                    <div class="w-16 h-16 bg-orange-100 text-orange-primary rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-orange-primary group-hover:text-white transition">
+                        <i class="fas fa-truck text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Fast Delivery</h4>
+                    <p class="text-gray-600">Layanan pengiriman cepat dalam 24 jam untuk area kota besar.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-xl transition group">
+                    <div class="w-16 h-16 bg-orange-100 text-orange-primary rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-orange-primary group-hover:text-white transition">
+                        <i class="fas fa-undo text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Easy Returns</h4>
+                    <p class="text-gray-600">Kebijakan pengembalian barang 7 hari tanpa biaya tambahan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-white overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row-reverse items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pl-12">
+                    <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&q=80&w=1000" alt="Fitur" class="rounded-lg shadow-2xl">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-4xl font-bold mb-6">Kenapa Memilih Kami?</h2>
+                    <div class="space-y-6">
+                        <div class="flex space-x-4">
+                            <div class="text-orange-primary text-2xl pt-1"><i class="fas fa-gem"></i></div>
+                            <div>
+                                <h5 class="text-xl font-bold mb-2">Kualitas Premium</h5>
+                                <p class="text-gray-600">Hanya menggunakan bahan katun terbaik yang tidak panas dan tahan lama.</p>
+                            </div>
+                        </div>
+                        <div class="flex space-x-4">
+                            <div class="text-orange-primary text-2xl pt-1"><i class="fas fa-tag"></i></div>
+                            <div>
+                                <h5 class="text-xl font-bold mb-2">Harga Kompetitif</h5>
+                                <p class="text-gray-600">Harga langsung dari produsen tanpa melalui perantara pihak ketiga.</p>
+                            </div>
+                        </div>
+                        <div class="flex space-x-4">
+                            <div class="text-orange-primary text-2xl pt-1"><i class="fas fa-users"></i></div>
+                            <div>
+                                <h5 class="text-xl font-bold mb-2">Desain Inklusif</h5>
+                                <p class="text-gray-600">Tersedia berbagai ukuran mulai dari XS hingga 5XL.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Section (Gallery/Koleksi) -->
+    <section id="project" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">Koleksi Terbaru</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="group relative overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&q=80&w=500" alt="Produk 1" class="w-full h-80 object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex flex-col justify-end p-4 opacity-0 group-hover:opacity-100 transition">
+                        <h6 class="text-white font-bold">Summer Dress</h6>
+                        <p class="text-orange-400">Casual Style</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1539106604051-9b99833205a9?auto=format&fit=crop&q=80&w=500" alt="Produk 2" class="w-full h-80 object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex flex-col justify-end p-4 opacity-0 group-hover:opacity-100 transition">
+                        <h6 class="text-white font-bold">Classic Suit</h6>
+                        <p class="text-orange-400">Formal Wear</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&q=80&w=500" alt="Produk 3" class="w-full h-80 object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex flex-col justify-end p-4 opacity-0 group-hover:opacity-100 transition">
+                        <h6 class="text-white font-bold">Boho Chic</h6>
+                        <p class="text-orange-400">Streetwear</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&q=80&w=500" alt="Produk 4" class="w-full h-80 object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex flex-col justify-end p-4 opacity-0 group-hover:opacity-100 transition">
+                        <h6 class="text-white font-bold">Denim Jacket</h6>
+                        <p class="text-orange-400">Winter Edition</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">Dibalik Layar</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="text-center">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=300" alt="CEO" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <h5 class="text-xl font-bold">Budi Santoso</h5>
+                    <p class="text-orange-primary">Founder & CEO</p>
+                </div>
+                <div class="text-center">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=300" alt="Designer" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <h5 class="text-xl font-bold">Siska Putri</h5>
+                    <p class="text-orange-primary">Creative Designer</p>
+                </div>
+                <div class="text-center">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=300" alt="Manager" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <h5 class="text-xl font-bold">Andi Wijaya</h5>
+                    <p class="text-orange-primary">Production Manager</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-12">Paket Langganan</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-200">
+                    <h5 class="text-2xl font-bold mb-4">Silver</h5>
+                    <div class="text-4xl font-bold mb-6">Rp 199k<span class="text-lg text-gray-500 font-normal">/bln</span></div>
+                    <ul class="text-left space-y-4 mb-8">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Diskon 5% Semua Produk</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Gratis Ongkir (Pulau Jawa)</li>
+                        <li><i class="fas fa-times text-red-500 mr-2"></i> Akses VIP Collection</li>
+                    </ul>
+                    <button class="w-full py-3 rounded-full border-2 border-orange-primary text-orange-primary font-bold hover:bg-orange-primary hover:text-white transition">Pilih Paket</button>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-xl border-2 border-orange-primary scale-105 relative">
+                    <span class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-orange-primary text-white px-4 py-1 rounded-full text-sm">Terpopuler</span>
+                    <h5 class="text-2xl font-bold mb-4">Gold</h5>
+                    <div class="text-4xl font-bold mb-6">Rp 499k<span class="text-lg text-gray-500 font-normal">/bln</span></div>
+                    <ul class="text-left space-y-4 mb-8">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Diskon 15% Semua Produk</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Gratis Ongkir Nasional</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Akses VIP Collection</li>
+                    </ul>
+                    <button class="w-full py-3 rounded-full bg-orange-primary text-white font-bold hover:bg-orange-600 transition">Pilih Paket</button>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-200">
+                    <h5 class="text-2xl font-bold mb-4">Platinum</h5>
+                    <div class="text-4xl font-bold mb-6">Rp 999k<span class="text-lg text-gray-500 font-normal">/bln</span></div>
+                    <ul class="text-left space-y-4 mb-8">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Diskon 30% Semua Produk</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Gratis Ongkir Seluruh Dunia</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Personal Shopper</li>
+                    </ul>
+                    <button class="w-full py-3 rounded-full border-2 border-orange-primary text-orange-primary font-bold hover:bg-orange-primary hover:text-white transition">Pilih Paket</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-12">Apa Kata Mereka?</h2>
+            <div class="max-w-4xl mx-auto italic text-xl text-gray-600">
+                <p class="mb-8 text-2xl font-medium">"Kualitas kain dari Zora benar-benar tidak main-main. Saya sudah mencuci kaosnya berkali-kali dan warnanya tetap cerah seperti baru pertama kali beli!"</p>
+                <div class="flex items-center justify-center space-x-4 not-italic">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=150" alt="Customer" class="w-16 h-16 rounded-full object-cover">
+                    <div class="text-left">
+                        <h6 class="font-bold text-gray-900">Maya Indah</h6>
+                        <p class="text-sm text-gray-500">Influencer Mode</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">Pertanyaan Umum</h2>
+            <div class="max-w-3xl mx-auto space-y-4">
+                <div class="border-b border-gray-200 pb-4">
+                    <button class="flex justify-between items-center w-full text-left font-bold text-lg focus:outline-none">
+                        <span>Bagaimana cara menentukan ukuran yang tepat?</span>
+                        <i class="fas fa-chevron-down text-orange-primary"></i>
+                    </button>
+                    <p class="text-gray-600 mt-2">Kami menyediakan tabel ukuran detail di setiap halaman produk. Anda bisa mengukurnya menggunakan pita ukur pada dada dan pinggang.</p>
+                </div>
+                <div class="border-b border-gray-200 pb-4">
+                    <button class="flex justify-between items-center w-full text-left font-bold text-lg focus:outline-none">
+                        <span>Berapa lama waktu pengiriman?</span>
+                        <i class="fas fa-chevron-down text-orange-primary"></i>
+                    </button>
+                    <p class="text-gray-600 mt-2">Untuk wilayah Jabodetabek biasanya 1-2 hari kerja. Luar kota 3-5 hari kerja.</p>
+                </div>
+                <div class="border-b border-gray-200 pb-4">
+                    <button class="flex justify-between items-center w-full text-left font-bold text-lg focus:outline-none">
+                        <span>Apakah bisa tukar size?</span>
+                        <i class="fas fa-chevron-down text-orange-primary"></i>
+                    </button>
+                    <p class="text-gray-600 mt-2">Ya, bisa. Maksimal 3 hari setelah barang diterima dengan syarat label belum dilepas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-4xl font-bold">Blog & Tren</h2>
+                    <p class="text-gray-600">Tips dan trik fashion harian untuk Anda.</p>
+                </div>
+                <a href="#" class="text-orange-primary font-bold hover:underline">Lihat Semua Artikel</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="rounded-xl overflow-hidden shadow-lg group">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&q=80&w=800" alt="Blog 1" class="w-full h-48 object-cover group-hover:scale-105 transition">
+                    <div class="p-6">
+                        <span class="text-orange-primary text-sm font-bold uppercase">Tips</span>
+                        <h4 class="text-xl font-bold mt-2 mb-4">5 Cara Padu Padan Warna Oranye Agar Tetap Elegan</h4>
+                        <p class="text-gray-600 mb-4">Warna oranye bisa terlihat mencolok jika tidak dipadukan dengan benar. Berikut tipsnya...</p>
+                        <a href="#" class="font-bold hover:text-orange-primary transition">Baca Selengkapnya</a>
+                    </div>
+                </div>
+                <div class="rounded-xl overflow-hidden shadow-lg group">
+                    <img src="https://images.unsplash.com/photo-1445205170230-053b830c6050?auto=format&fit=crop&q=80&w=800" alt="Blog 2" class="w-full h-48 object-cover group-hover:scale-105 transition">
+                    <div class="p-6">
+                        <span class="text-orange-primary text-sm font-bold uppercase">Trends</span>
+                        <h4 class="text-xl font-bold mt-2 mb-4">Prediksi Fashion Tahun 2024: Gaya Retro Kembali</h4>
+                        <p class="text-gray-600 mb-4">Gaya era 90-an kembali mendominasi panggung catwalk tahun ini. Siapkan koleksi denim Anda!</p>
+                        <a href="#" class="font-bold hover:text-orange-primary transition">Baca Selengkapnya</a>
+                    </div>
+                </div>
+                <div class="rounded-xl overflow-hidden shadow-lg group">
+                    <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&q=80&w=800" alt="Blog 3" class="w-full h-48 object-cover group-hover:scale-105 transition">
+                    <div class="p-6">
+                        <span class="text-orange-primary text-sm font-bold uppercase">Sustainability</span>
+                        <h4 class="text-xl font-bold mt-2 mb-4">Kenapa Kita Harus Memilih Bahan Organik?</h4>
+                        <p class="text-gray-600 mb-4">Fashion ramah lingkungan bukan sekadar tren, tapi kebutuhan untuk masa depan bumi kita.</p>
+                        <a href="#" class="font-bold hover:text-orange-primary transition">Baca Selengkapnya</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-900 text-white">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-4xl font-bold mb-6">Hubungi Kami</h2>
+                <p class="text-gray-400 mb-8">Punya pertanyaan atau ingin berkonsultasi? Kirimkan pesan kepada kami dan tim kami akan segera menghubungi Anda.</p>
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-4">
+                        <div class="text-orange-primary text-xl"><i class="fas fa-map-marker-alt"></i></div>
+                        <p>Jl. Fashion Indah No. 12, Jakarta Selatan</p>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <div class="text-orange-primary text-xl"><i class="fas fa-phone"></i></div>
+                        <p>+62 812 3456 7890</p>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <div class="text-orange-primary text-xl"><i class="fas fa-envelope"></i></div>
+                        <p>info@zorafashion.com</p>
+                    </div>
+                </div>
+            </div>
+            <form class="bg-white p-8 rounded-xl text-gray-800">
+                <div class="mb-4">
+                    <label class="block text-sm font-bold mb-2">Nama Lengkap</label>
+                    <input type="text" class="w-full p-3 border rounded-md focus:border-orange-primary outline-none" placeholder="Masukkan nama Anda">
+                </div>
+                <div class="mb-4">
+                    <label class="block text-sm font-bold mb-2">Email</label>
+                    <input type="email" class="w-full p-3 border rounded-md focus:border-orange-primary outline-none" placeholder="email@contoh.com">
+                </div>
+                <div class="mb-4">
+                    <label class="block text-sm font-bold mb-2">Pesan</label>
+                    <textarea class="w-full p-3 border rounded-md h-32 focus:border-orange-primary outline-none" placeholder="Tuliskan pesan Anda di sini"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-orange-primary text-white py-3 rounded-md font-bold hover:bg-orange-600 transition">Kirim Pesan</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-10 text-center border-t border-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="text-2xl font-bold text-orange-primary mb-6">ZORA<span class="text-white">FASHION</span></div>
+            <div class="flex justify-center space-x-6 mb-8">
+                <a href="#" class="text-gray-400 hover:text-white text-xl transition"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-gray-400 hover:text-white text-xl transition"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="text-gray-400 hover:text-white text-xl transition"><i class="fab fa-tiktok"></i></a>
+                <a href="#" class="text-gray-400 hover:text-white text-xl transition"><i class="fab fa-twitter"></i></a>
+            </div>
+            <p class="text-gray-500 text-sm">&copy; 2024 Zora Fashion. Seluruh Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="fixed bottom-8 right-8 bg-orange-primary text-white w-12 h-12 rounded-full shadow-2xl z-50 flex items-center justify-center hover:bg-orange-600 transition focus:outline-none">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Mobile Menu Overlay (Simple) -->
+    <div id="mobileMenu" class="fixed inset-0 bg-white z-[60] flex flex-col items-center justify-center space-y-8 text-2xl font-bold hidden">
+        <button id="closeMenu" class="absolute top-6 right-6 text-4xl">&times;</button>
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#contact" class="nav-link text-orange-primary">Contact</a>
+    </div>
+
+    <script>
+        // Back to Top Logic
+        const backToTopBtn = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 500) {
+                backToTopBtn.style.display = 'flex';
+                setTimeout(() => backToTopBtn.style.opacity = '1', 10);
+            } else {
+                backToTopBtn.style.opacity = '0';
+                setTimeout(() => backToTopBtn.style.display = 'none', 300);
+            }
+        });
+
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Mobile Menu Logic
+        const menuBtn = document.getElementById('menuBtn');
+        const closeMenu = document.getElementById('closeMenu');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        menuBtn.addEventListener('click', () => mobileMenu.classList.remove('hidden'));
+        closeMenu.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Simple Form Submission Feedback
+        const contactForm = document.querySelector('form');
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const messageBox = document.createElement('div');
+            messageBox.className = 'fixed top-10 left-1/2 -translate-x-1/2 bg-green-500 text-white px-6 py-3 rounded-lg shadow-xl z-[100]';
+            messageBox.innerText = 'Pesan Anda berhasil dikirim! Kami akan menghubungi Anda segera.';
+            document.body.appendChild(messageBox);
+            contactForm.reset();
+            setTimeout(() => messageBox.remove(), 4000);
+        });
+    </script>
+</body>
+</html>
